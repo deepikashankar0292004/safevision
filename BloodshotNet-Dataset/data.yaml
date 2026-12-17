@@ -1,0 +1,6 @@
+names:
+  0: blood
+path: /Users/bit/Documents/talpa-content-checker/detect-fear-clusters-exp/blood_detect/data/processed_movie_blood_v1
+test: images/test
+train: images/train
+val: images/val
